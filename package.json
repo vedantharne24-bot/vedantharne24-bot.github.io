@@ -1,0 +1,4 @@
+{"name":"vedant-portfolio","private":true,"version":"1.0.0","type":"module",
+"scripts":{"dev":"vite --port 5199 --strictPort","build":"vite build","single":"vite build --mode single"},
+"dependencies":{"@fontsource-variable/anybody":"*","@fontsource-variable/instrument-sans":"*","@fontsource-variable/martian-mono":"*","lenis":"^1.1.0","three":"0.170.0"},
+"devDependencies":{"fontkit":"*","vite":"^6.0.0","vite-plugin-singlefile":"*"}}
