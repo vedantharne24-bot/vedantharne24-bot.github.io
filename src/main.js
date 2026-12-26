@@ -201,7 +201,7 @@ async function boot(){
   $('#again').onclick=()=>{resetLap();go(0,{duration:3})};
   const rest={grid:0,driver:1.5,machine:2.3,pit:6.5,standings:10.5,finish:12};
   $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href').slice(1),i=secs.findIndex(s=>s.id===id);if(i<0)return;e.preventDefault();go(yOf(rest[id]??i+.5))}));
-  const mail=$('#mail');mail.onclick=async()=>{const t='vedant.harne24@vit.edu';try{await navigator.clipboard.writeText(t);mail.textContent='Copied to clipboard'}catch{const g=getSelection();g.selectAllChildren(mail)}setTimeout(()=>mail.textContent=t,1800)};
+  const mail=$('#mail');mail.onclick=async()=>{const t='harnevedant019@gmail.com';try{await navigator.clipboard.writeText(t);mail.textContent='Copied to clipboard'}catch{const g=getSelection();g.selectAllChildren(mail)}setTimeout(()=>mail.textContent=t,1800)};
   const eng=new Engine(),snd=$('#snd');snd.onclick=()=>{const on=eng.toggle();snd.setAttribute('aria-pressed',on);$('span',snd).textContent='Engine sound '+(on?'on':'off')};
   let mx=0,my=0,tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1},{passive:true});
   const lic=$('#lic'),sticks=secs.map(s=>$('.stick',s)),boards=$$('[data-viz]'),parts=$$('.parts li'),leadE=$('#lead'),leadP=$('path',leadE),leadC=$('circle',leadE),navs=$$('#top nav a');
